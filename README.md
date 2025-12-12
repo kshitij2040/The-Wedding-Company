@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Quiz Application
 
-## Getting Started
+A beautiful and interactive quiz application built with modern web technologies, featuring smooth animations and an intuitive user interface for The Wedding Company.
 
-First, run the development server:
+## 🚀 Setup Instructions
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Getting started with this project is super simple:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run the development server**
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000) 
 
-To learn more about Next.js, take a look at the following resources:
+That's it! You're ready to go. 🎉
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Tech Stack Used
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project leverages some awesome modern technologies:
 
-## Deploy on Vercel
+- **Next.js 16** - The React framework for production
+- **TypeScript** - Type safety and better developer experience
+- **Tailwind CSS v4** - For beautiful, responsive styling
+- **Framer Motion** - Smooth animations (especially the score counter!)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Key Features Implemented
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Here's what makes this quiz app special:
+
+- **Dynamic Question Flow** - Navigate through questions with smooth transitions
+- **Progress Tracking** - Visual progress indicator shows how far you've come
+- **Smart Navigation** - Back and Next buttons that adapt based on your progress
+- **Answer Selection** - Click to select answers with visual feedback
+- **Animated Results** - Watch your score count up from 0 to your final percentage
+- **Cute Mascot** - A friendly cat paw mascot greets you on the first question
+- **Responsive Design** - Works beautifully on desktop and mobile devices
+- **Gradient Background** - Eye-catching gradient backdrop for visual appeal
+- **Answer Validation** - Can't submit until all questions are answered
+
+##  Assumptions Made
+
+While building this application, I made a few thoughtful decisions:
+
+- **Quiz Structure** - Questions are stored in a simple array format for easy management
+- **Scoring System** - Each correct answer is worth 10 points
+- **Single Attempt** - Users can change their answers before submitting, but results are final once submitted
+- **Mascot Visibility** - The cute mascot only appears on the first question to welcome users
+- **Desktop First** - The mascot is hidden on mobile devices to maintain a clean layout
+
+## Time Spent on Assignment
+
+The development of this quiz application took approximately **4-5 hours**.
+
+# The-Wedding-Company
